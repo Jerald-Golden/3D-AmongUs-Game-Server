@@ -63,7 +63,7 @@ export class State extends Schema {
 
 // Combined Room class to handle chat and state
 export class RoomHandler extends Room<State> {
-    maxClients = parseInt(process.env.REACT_APP_MAX_CLIENT);
+    maxClients = parseInt(process.env.REACT_APP_MAX_CLIENT ?? process.env.MAX_CLIENTS ?? "10", 10);
 
     // Store client session IDs and roles
     clientRoles: Map<string, string> = new Map();

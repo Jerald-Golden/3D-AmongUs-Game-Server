@@ -1,6 +1,7 @@
 {
     "compilerOptions": {
         "outDir": "build",
+        "rootDir": "src",
         "module": "commonjs",
         "lib": ["es6"],
         "target": "es2016",
@@ -17,5 +18,8 @@
     },
     "include": [
       "src"
+    ],
+    "exclude": [
+      "src/dev.ts"
     ]
 }

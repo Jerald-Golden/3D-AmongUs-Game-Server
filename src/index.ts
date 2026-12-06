@@ -1,5 +1,8 @@
+import config from "@colyseus/tools";
 import { listen } from "@colyseus/tools";
 
-import appConfig from "./app.config";
+import { appConfigOptions } from "./app.config";
+
+const appConfig = config(appConfigOptions);
 
 listen(appConfig);

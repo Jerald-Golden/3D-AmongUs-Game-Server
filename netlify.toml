@@ -1,0 +1,14 @@
+# Colyseus multiplayer server on Netlify Server (WebSockets supported).
+# Requires Netlify CLI 27.17.0+ and Node 24+ on the build.
+# Netlify Server is Early Access: credit-based plans (see Netlify docs).
+
+[build]
+  command = "npm run build"
+  publish = "public"
+
+[build.environment]
+  NODE_VERSION = "24"
+  NODE_ENV = "production"
+
+[dev]
+  command = "npm run dev"
