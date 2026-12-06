@@ -6,9 +6,11 @@
  * @see https://docs.netlify.com/build/server/get-started/
  * @see https://docs.netlify.com/build/server/real-time/
  */
-import { listen } from "@colyseus/tools";
+import config, { listen } from "@colyseus/tools";
 
-import appConfig from "../../src/app.config";
+import { appConfigOptions } from "../../src/app.config";
+
+const appConfig = config(appConfigOptions);
 
 const port = Number(process.env.PORT);
 if (!Number.isFinite(port)) {
