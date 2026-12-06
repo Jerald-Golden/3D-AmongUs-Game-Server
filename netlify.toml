@@ -8,7 +8,8 @@
 
 [build.environment]
   NODE_VERSION = "24"
-  NODE_ENV = "production"
+  # Do not set NODE_ENV=production here — npm skips devDependencies (including typescript).
+  # Set NODE_ENV=production in the Netlify UI for runtime / Functions scope only.
 
 [dev]
   command = "npm run dev"

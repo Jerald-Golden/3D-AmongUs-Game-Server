@@ -39,7 +39,7 @@ Use your Colyseus client against the URL shown by the CLI (same host as the dev 
    - `JWT_SECRET`
    - `SESSION_SECRET`
    - `REACT_APP_MAX_CLIENT` (or `MAX_CLIENTS`) — e.g. `10`
-   - `NODE_ENV` = `production` (already set in `netlify.toml` for builds)
+   - `NODE_ENV` = `production` (runtime only — do **not** set this as a build env var, or `tsc` will not install)
 5. Deploy. Your game client should connect to:
 
    `wss://<your-site-name>.netlify.app`
